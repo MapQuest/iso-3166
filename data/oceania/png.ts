@@ -24,7 +24,7 @@ export const PNG: Country = {
     ['MPL', ['Morobe', Subdivisions.PROVINCE]],
     ['MPM', ['Madang', Subdivisions.PROVINCE]],
     ['MRL', ['Manus', Subdivisions.PROVINCE]],
-    ['NCD', ['National Capital District (Port Moresby)', Subdivisions.DISTRICT]],
+    ['NCD', ['National Capital District (Port Moresby)', Subdivisions.DISTRICT, { aliases: ['National Capital District'] }]],
     ['NIK', ['New Ireland', Subdivisions.PROVINCE]],
     ['NPP', ['Northern', Subdivisions.PROVINCE]],
     ['NSB', ['Bougainville', Subdivisions.AUTONOMOUS_REGION]],

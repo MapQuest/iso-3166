@@ -185,10 +185,10 @@ export const Subdivisions = {
   RURAL_MUNICIPALITY: 'Rural Municipality',
   /** ISO category for Mount Athos, the self-governing monastic territory in Greece */
   SELF_GOVERNED_PART: 'Self-Governed Part',
-  /** A territory with a high degree of autonomy (e.g. Hong Kong, Macau) */
-  SPECIAL_ADMINISTRATIVE_REGION: 'Special Administrative Region',
   /** A city classified as a special administrative city (e.g. Phatthaya in Thailand) */
   SPECIAL_ADMINISTRATIVE_CITY: 'Special Administrative City',
+  /** A territory with a high degree of autonomy (e.g. Hong Kong, Macau) */
+  SPECIAL_ADMINISTRATIVE_REGION: 'Special Administrative Region',
   /** A city with special administrative status (e.g. Seoul in South Korea) */
   SPECIAL_CITY: 'Special City',
   /** An island subdivision with a special authority (e.g. Chatham Islands in New Zealand) */

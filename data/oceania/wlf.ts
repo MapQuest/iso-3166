@@ -3,7 +3,7 @@ import type { Country } from '../types.js'
 
 export const WLF: Country = {
   name: 'Wallis and Futuna',
-  names: { native: 'Wallis-et-Futuna' },
+  names: { native: 'Wallis-et-Futuna', en: 'Wallis & Futuna Islands' },
   e164: 681,
   fips: 'WF',
   alpha2: 'WF',

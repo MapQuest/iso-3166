@@ -16,7 +16,7 @@ export const TUV: Country = {
     ['NKF', ['Nukufetau', Subdivisions.ISLAND_COUNCIL]],
     ['NKL', ['Nukulaelae', Subdivisions.ISLAND_COUNCIL]],
     ['NMA', ['Nanumea', Subdivisions.ISLAND_COUNCIL]],
-    ['NMG', ['Nanumaga', Subdivisions.ISLAND_COUNCIL]],
+    ['NMG', ['Nanumaga', Subdivisions.ISLAND_COUNCIL, { en: 'Nanumanga' }]],
     ['NUI', ['Nui', Subdivisions.ISLAND_COUNCIL]],
     ['VAI', ['Vaitupu', Subdivisions.ISLAND_COUNCIL]],
   ]),

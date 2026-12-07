@@ -15,7 +15,7 @@ export const PLW: Country = {
     ['002', ['Aimeliik', Subdivisions.STATE]],
     ['004', ['Airai', Subdivisions.STATE]],
     ['010', ['Angaur', Subdivisions.STATE]],
-    ['050', ['Hatohobei', Subdivisions.STATE]],
+    ['050', ['Hatohobei', Subdivisions.STATE, { aliases: ['Hatobohei'] }]],
     ['100', ['Kayangel', Subdivisions.STATE]],
     ['150', ['Koror', Subdivisions.STATE]],
     ['212', ['Melekeok', Subdivisions.STATE]],
