@@ -3,6 +3,7 @@ import config from '@mapquest/team/jest.config.js'
 
 export default {
   ...config,
+  modulePathIgnorePatterns: [...(config.modulePathIgnorePatterns ?? []), '<rootDir>/dist/'],
   moduleNameMapper: {
     ...config.moduleNameMapper,
     '^(\\.{1,2}/.*)\\.js$': '$1',
@@ -12,7 +13,7 @@ export default {
     '\\.tsx?$': ['ts-jest', {
       tsconfig: {
         module: 'CommonJS',
-        moduleResolution: 'Node',
+        moduleResolution: 'Bundler',
         verbatimModuleSyntax: false,
       },
     }],
