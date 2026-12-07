@@ -54,7 +54,9 @@ describe('.country()', () => {
 describe('.subdivision()', () => {
   it('retains a legacy code without replacing the current subdivision code', () => {
     for (const [legacyCode, currentCode] of [
+      ['PL-DS', 'PL-02'],
       ['CN-11', 'CN-BJ'],
+      ['MK-01', 'MK-801'],
     ]) {
       const legacy = subdivision(legacyCode)
       const current = subdivision(currentCode)
@@ -65,9 +67,11 @@ describe('.subdivision()', () => {
       expect(legacy?.name).toBe(current?.name)
       expect(legacy?.type).toBe(current?.type)
     }
+    expect(subdivision('POL-DS')).toBe(subdivision('PL-DS'))
   })
 
   it('retains alternate-language names and prior lookup spellings', () => {
+    expect(subdivision('BE', 'Brussels Hoofdstedelijk Gewest')).toBe(subdivision('BE-BRU'))
     expect(subdivision('KR', "Seoul-T'ǔkpyǒlshi")).toBe(subdivision('KR-11'))
   })
 
@@ -75,6 +79,7 @@ describe('.subdivision()', () => {
     expect(subdivision('IR-01')?.name).toBe('Gīlān')
     expect(subdivision('IR-03')?.name).toBe('Āz̄ārbāyjān-e Shārqī')
     expect(subdivision('OM-BA')).toBeUndefined()
+    expect(subdivision('AL-BR')).toBeUndefined()
   })
 
   it('returns a named result for a full subdivision code', () => {

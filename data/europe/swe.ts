@@ -1,0 +1,35 @@
+import { Subdivisions } from '../subdivisions.js'
+import type { Country } from '../types.js'
+
+export const SWE: Country = {
+  name: 'Sweden',
+  e164: 46,
+  fips: 'SW',
+  alpha2: 'SE',
+  alpha3: 'SWE',
+  ioc: 'SWE',
+  numeric: 752,
+  subdivisions: new Map([
+    ['AB', ['Stockholms län [SE-01]', Subdivisions.COUNTY, { aliases: ['Stockholms län'] }]],
+    ['AC', ['Västerbottens län [SE-24]', Subdivisions.COUNTY, { aliases: ['Västerbottens län'] }]],
+    ['BD', ['Norrbottens län [SE-25]', Subdivisions.COUNTY, { aliases: ['Norrbottens län'] }]],
+    ['C', ['Uppsala län [SE-03]', Subdivisions.COUNTY, { aliases: ['Uppsala län'] }]],
+    ['D', ['Södermanlands län [SE-04]', Subdivisions.COUNTY, { aliases: ['Södermanlands län'] }]],
+    ['E', ['Östergötlands län [SE-05]', Subdivisions.COUNTY, { aliases: ['Östergötlands län'] }]],
+    ['F', ['Jönköpings län [SE-06]', Subdivisions.COUNTY, { aliases: ['Jönköpings län'] }]],
+    ['G', ['Kronobergs län [SE-07]', Subdivisions.COUNTY, { aliases: ['Kronobergs län'] }]],
+    ['H', ['Kalmar län [SE-08]', Subdivisions.COUNTY, { aliases: ['Kalmar län'] }]],
+    ['I', ['Gotlands län [SE-09]', Subdivisions.COUNTY, { aliases: ['Gotlands län'] }]],
+    ['K', ['Blekinge län [SE-10]', Subdivisions.COUNTY, { aliases: ['Blekinge län'] }]],
+    ['M', ['Skåne län [SE-12]', Subdivisions.COUNTY, { aliases: ['Skåne län'] }]],
+    ['N', ['Hallands län [SE-13]', Subdivisions.COUNTY, { aliases: ['Hallands län'] }]],
+    ['O', ['Västra Götalands län [SE-14]', Subdivisions.COUNTY, { aliases: ['Västra Götalands län'] }]],
+    ['S', ['Värmlands län [SE-17]', Subdivisions.COUNTY, { aliases: ['Värmlands län'] }]],
+    ['T', ['Örebro län [SE-18]', Subdivisions.COUNTY, { aliases: ['Örebro län'] }]],
+    ['U', ['Västmanlands län [SE-19]', Subdivisions.COUNTY, { aliases: ['Västmanlands län'] }]],
+    ['W', ['Dalarnas län [SE-20]', Subdivisions.COUNTY, { aliases: ['Dalarnas län'] }]],
+    ['X', ['Gävleborgs län [SE-21]', Subdivisions.COUNTY, { aliases: ['Gävleborgs län'] }]],
+    ['Y', ['Västernorrlands län [SE-22]', Subdivisions.COUNTY, { aliases: ['Västernorrlands län'] }]],
+    ['Z', ['Jämtlands län [SE-23]', Subdivisions.COUNTY, { aliases: ['Jämtlands län'] }]],
+  ]),
+}

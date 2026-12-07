@@ -1,0 +1,35 @@
+import { Subdivisions } from '../subdivisions.js'
+import type { Country } from '../types.js'
+
+export const HRV: Country = {
+  name: 'Croatia',
+  e164: 385,
+  fips: 'HR',
+  alpha2: 'HR',
+  alpha3: 'HRV',
+  ioc: 'CRO',
+  numeric: 191,
+  subdivisions: new Map([
+    ['01', ['Zagrebačka županija', Subdivisions.COUNTY]],
+    ['02', ['Krapinsko-zagorska županija', Subdivisions.COUNTY]],
+    ['03', ['Sisačko-moslavačka županija', Subdivisions.COUNTY]],
+    ['04', ['Karlovačka županija', Subdivisions.COUNTY]],
+    ['05', ['Varaždinska županija', Subdivisions.COUNTY]],
+    ['06', ['Koprivničko-križevačka županija', Subdivisions.COUNTY]],
+    ['07', ['Bjelovarsko-bilogorska županija', Subdivisions.COUNTY]],
+    ['08', ['Primorsko-goranska županija', Subdivisions.COUNTY]],
+    ['09', ['Ličko-senjska županija', Subdivisions.COUNTY]],
+    ['10', ['Virovitičko-podravska županija', Subdivisions.COUNTY]],
+    ['11', ['Požeško-slavonska županija', Subdivisions.COUNTY]],
+    ['12', ['Brodsko-posavska županija', Subdivisions.COUNTY]],
+    ['13', ['Zadarska županija', Subdivisions.COUNTY]],
+    ['14', ['Osječko-baranjska županija', Subdivisions.COUNTY]],
+    ['15', ['Šibensko-kninska županija', Subdivisions.COUNTY]],
+    ['16', ['Vukovarsko-srijemska županija', Subdivisions.COUNTY]],
+    ['17', ['Splitsko-dalmatinska županija', Subdivisions.COUNTY]],
+    ['18', ['Istarska županija', Subdivisions.COUNTY]],
+    ['19', ['Dubrovačko-neretvanska županija', Subdivisions.COUNTY]],
+    ['20', ['Međimurska županija', Subdivisions.COUNTY]],
+    ['21', ['Grad Zagreb', Subdivisions.CITY]],
+  ]),
+}
