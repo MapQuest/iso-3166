@@ -1,5 +1,6 @@
 export * as africa from './africa/index.js'
 export * as americas from './americas/index.js'
+export * as antarctica from './antarctica/index.js'
 export * as asia from './asia/index.js'
 export * as europe from './europe/index.js'
 export * as oceania from './oceania/index.js'

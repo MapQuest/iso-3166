@@ -42,6 +42,10 @@
     "./africa": {
       "types": "./dist/data/africa/index.d.ts",
       "import": "./dist/data/africa/index.js"
+    },
+    "./antarctica": {
+      "types": "./dist/data/antarctica/index.d.ts",
+      "import": "./dist/data/antarctica/index.js"
     }
   },
   "files": [

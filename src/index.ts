@@ -11,11 +11,12 @@
 import { register } from './core.js'
 import * as africa from '../data/africa/index.js'
 import * as americas from '../data/americas/index.js'
+import * as antarctica from '../data/antarctica/index.js'
 import * as asia from '../data/asia/index.js'
 import * as europe from '../data/europe/index.js'
 import * as oceania from '../data/oceania/index.js'
 
-register(africa, americas, asia, europe, oceania)
+register(africa, americas, antarctica, asia, europe, oceania)
 
 export type { Country, Locality, LocalizedNames, CountryPack, Subdivision } from './core.js'
 export type { SubdivisionType } from './core.js'

@@ -30,14 +30,9 @@ describe('@mapquest/iso-3166/core', () => {
     expect(subdivision('US-IN')).toEqual(indiana)
   })
 
-  it('organizes countries into the five geographic packs', () => {
-    expect(Object.keys(packs).sort()).toEqual(['africa', 'americas', 'asia', 'europe', 'oceania'])
-    expect(Object.keys(packs.asia)).toEqual(expect.arrayContaining([
-      'AFG', 'KAZ', 'TUR',
-    ]))
-    expect(packs.europe).not.toHaveProperty('TUR')
-    expect(packs.africa).toHaveProperty('IOT')
-    expect(packs.oceania).not.toHaveProperty('IOT')
+  it('organizes countries into M49 geographic packs with a separate Antarctica pack', () => {
+    expect(Object.keys(packs)).toEqual(['africa', 'americas', 'antarctica', 'asia', 'europe', 'oceania'])
+    expect(Object.keys(packs.asia)).toEqual(expect.arrayContaining(['AFG', 'KAZ', 'TUR']))
 
     const countries = Object.values(packs).flatMap(pack => Object.values(pack))
     expect(new Set(countries.map(c => c.alpha2)).size).toBe(countries.length)

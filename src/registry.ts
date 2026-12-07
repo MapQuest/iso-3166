@@ -5,6 +5,7 @@ import type { Country, LocalizedNames, Subdivision } from '../data/types.js'
  *
  * Built-in packs are exported from `/africa`, `/americas`, `/asia`, `/europe`,
  * and `/oceania`, following UN M49 geographic groupings where separately listed.
+ * `/antarctica` holds Antarctica separately because M49 assigns it no region.
  * Each pack's module namespace is a CountryPack; `/regions` groups these packs
  * as namespaces rather than forming a single CountryPack.
  *
