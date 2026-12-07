@@ -71,7 +71,7 @@ export const VNM: Country = {
     ['72', ['Đắk Nông', Subdivisions.PROVINCE]],
     ['73', ['Hậu Giang', Subdivisions.PROVINCE]],
     ['CT', ['Cần Thơ', Subdivisions.MUNICIPALITY]],
-    ['DN', ['Đà Nẵng', Subdivisions.MUNICIPALITY]],
+    ['DN', ['Đà Nẵng', Subdivisions.MUNICIPALITY, { en: 'Da Nang' }]],
     ['HN', ['Hà Nội', Subdivisions.MUNICIPALITY]],
     ['HP', ['Hải Phòng', Subdivisions.MUNICIPALITY]],
     ['SG', ['Hồ Chí Minh', Subdivisions.MUNICIPALITY]],

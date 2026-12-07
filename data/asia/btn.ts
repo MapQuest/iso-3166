@@ -14,7 +14,7 @@ export const BTN: Country = {
   subdivisions: new Map([
     ['11', ['Paro', Subdivisions.DISTRICT]],
     ['12', ['Chhukha', Subdivisions.DISTRICT]],
-    ['13', ['Haa', Subdivisions.DISTRICT]],
+    ['13', ['Haa', Subdivisions.DISTRICT, { aliases: ['Ha'] }]],
     ['14', ['Samtse', Subdivisions.DISTRICT]],
     ['15', ['Thimphu', Subdivisions.DISTRICT]],
     ['21', ['Tsirang', Subdivisions.DISTRICT]],
@@ -29,7 +29,7 @@ export const BTN: Country = {
     ['42', ['Monggar', Subdivisions.DISTRICT]],
     ['43', ['Pema Gatshel', Subdivisions.DISTRICT]],
     ['44', ['Lhuentse', Subdivisions.DISTRICT]],
-    ['45', ['Samdrup Jongkhar', Subdivisions.DISTRICT]],
+    ['45', ['Samdrup Jongkhar', Subdivisions.DISTRICT, { aliases: ['Samdrup Jongkha'] }]],
     ['GA', ['Gasa', Subdivisions.DISTRICT]],
     ['TY', ['Trashi Yangtse', Subdivisions.DISTRICT]],
   ]),

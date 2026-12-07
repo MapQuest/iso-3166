@@ -3,6 +3,7 @@ import type { Country } from '../types.js'
 
 export const TLS: Country = {
   name: 'Timor-Leste',
+  names: { en: 'East Timor' },
   e164: 670,
   fips: 'TT',
   alpha2: 'TL',
@@ -19,10 +20,10 @@ export const TLS: Country = {
     ['DI', ['Díli', Subdivisions.MUNICIPALITY]],
     ['ER', ['Ermera', Subdivisions.MUNICIPALITY]],
     ['LA', ['Lautem', Subdivisions.MUNICIPALITY]],
-    ['LI', ['Liquiçá', Subdivisions.MUNICIPALITY]],
+    ['LI', ['Liquiçá', Subdivisions.MUNICIPALITY, { tet: 'Likisá' }]],
     ['MF', ['Manufahi', Subdivisions.MUNICIPALITY]],
     ['MT', ['Manatuto', Subdivisions.MUNICIPALITY]],
-    ['OE', ['Oecusse', Subdivisions.SPECIAL_ADMINISTRATIVE_REGION]],
-    ['VI', ['Viqueque', Subdivisions.MUNICIPALITY]],
+    ['OE', ['Oecusse', Subdivisions.SPECIAL_ADMINISTRATIVE_REGION, { aliases: ['Oecussi'] }]],
+    ['VI', ['Viqueque', Subdivisions.MUNICIPALITY, { tet: 'Vikeke' }]],
   ]),
 }

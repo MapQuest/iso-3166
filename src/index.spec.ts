@@ -30,6 +30,7 @@ describe('.country()', () => {
   })
 
   it('retains unambiguous v1 country names', () => {
+    expect(country('East Timor')).toBe(packs.asia.TLS)
     expect(country('St. Maarten')).toBe(packs.americas.SXM)
   })
 
@@ -51,6 +52,31 @@ describe('.country()', () => {
 })
 
 describe('.subdivision()', () => {
+  it('retains a legacy code without replacing the current subdivision code', () => {
+    for (const [legacyCode, currentCode] of [
+      ['CN-11', 'CN-BJ'],
+    ]) {
+      const legacy = subdivision(legacyCode)
+      const current = subdivision(currentCode)
+      expect(legacy).toBeDefined()
+      expect(current).toBeDefined()
+      expect(legacy?.code).toBe(legacyCode)
+      expect(current?.code).toBe(currentCode)
+      expect(legacy?.name).toBe(current?.name)
+      expect(legacy?.type).toBe(current?.type)
+    }
+  })
+
+  it('retains alternate-language names and prior lookup spellings', () => {
+    expect(subdivision('KR', "Seoul-T'ǔkpyǒlshi")).toBe(subdivision('KR-11'))
+  })
+
+  it('does not reinterpret reused codes or guess successors for split subdivisions', () => {
+    expect(subdivision('IR-01')?.name).toBe('Gīlān')
+    expect(subdivision('IR-03')?.name).toBe('Āz̄ārbāyjān-e Shārqī')
+    expect(subdivision('OM-BA')).toBeUndefined()
+  })
+
   it('returns a named result for a full subdivision code', () => {
     expect(subdivision('JP-27')).toStrictEqual({
       name: 'Osaka',

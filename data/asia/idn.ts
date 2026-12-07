@@ -13,7 +13,7 @@ export const IDN: Country = {
   subdivisions: new Map([
     ['AC', ['Aceh', Subdivisions.PROVINCE]],
     ['BA', ['Bali', Subdivisions.PROVINCE]],
-    ['BB', ['Kepulauan Bangka Belitung', Subdivisions.PROVINCE, { en: 'Bangka Belitung Islands' }]],
+    ['BB', ['Kepulauan Bangka Belitung', Subdivisions.PROVINCE, { en: 'Bangka Belitung Islands', aliases: ['Bangka Belitung'] }]],
     ['BE', ['Bengkulu', Subdivisions.PROVINCE]],
     ['BT', ['Banten', Subdivisions.PROVINCE]],
     ['GO', ['Gorontalo', Subdivisions.PROVINCE]],

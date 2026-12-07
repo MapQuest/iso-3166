@@ -32,7 +32,7 @@ export const TWN: Country = {
     ['TPE', ['Taipei', Subdivisions.SPECIAL_MUNICIPALITY]],
     ['TTT', ['Taitung', Subdivisions.COUNTY]],
     ['TAO', ['Taoyuan', Subdivisions.SPECIAL_MUNICIPALITY]],
-    ['ILA', ['Yilan', Subdivisions.COUNTY]],
+    ['ILA', ['Yilan', Subdivisions.COUNTY, { en: 'Ilan' }]],
     ['YUN', ['Yunlin', Subdivisions.COUNTY]],
   ]),
 }

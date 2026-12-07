@@ -17,6 +17,7 @@ export const Subdivisions = {
   AUTONOMOUS_MUNICIPALITY: 'Autonomous Municipality',
   /** A self-governing region with legislative autonomy (e.g. Åland Islands in Finland) */
   AUTONOMOUS_REGION: 'Autonomous Region',
+  AUTONOMOUS_REPUBLIC: 'Autonomous Republic',
   AUTONOMOUS_SECTOR: 'Autonomous Sector',
   /** A municipal subdivision typically used in large cities (e.g. boroughs of New York City) */
   BOROUGH: 'Borough',
@@ -48,6 +49,7 @@ export const Subdivisions = {
   /** An administrative unit used in countries like Bangladesh and Pakistan */
   DIVISION: 'Division',
   ECONOMIC_PREFECTURE: 'Economic Prefecture',
+  EMIRATE: 'Emirate',
   /** A territory classified as a federal capital territory (e.g. Islamabad in Pakistan) */
   FEDERAL_CAPITAL_TERRITORY: 'Federal Capital Territory',
   /** A dependency classified as federal (e.g. Dependencias Federales in Venezuela) */
@@ -98,6 +100,7 @@ export const Subdivisions = {
   PREFECTURE: 'Prefecture',
   /** A major administrative subdivision (e.g. provinces of Canada, China, or Argentina) */
   PROVINCE: 'Province',
+  RAYON: 'Rayon',
   /** A broad administrative area, often grouping smaller divisions (e.g. regions of France or Ghana) */
   REGION: 'Region',
   REGIONAL_STATE: 'Regional State',

@@ -1,0 +1,36 @@
+import { Subdivisions } from '../subdivisions.js'
+import type { Country } from '../types.js'
+
+export const YEM: Country = {
+  name: 'Yemen',
+  e164: 967,
+  fips: 'YM',
+  alpha2: 'YE',
+  alpha3: 'YEM',
+  ioc: 'YEM',
+  numeric: 887,
+  subdivisions: new Map([
+    ['AB', ['Abyan', Subdivisions.GOVERNORATE]],
+    ['AD', ['‘Adan', Subdivisions.GOVERNORATE]],
+    ['AM', ['‘Amrān', Subdivisions.GOVERNORATE]],
+    ['BA', ['Al Bayḑā’', Subdivisions.GOVERNORATE]],
+    ['DA', ['Aḑ Ḑāli‘', Subdivisions.GOVERNORATE]],
+    ['DH', ['Dhamār', Subdivisions.GOVERNORATE]],
+    ['HD', ['Ḩaḑramawt', Subdivisions.GOVERNORATE]],
+    ['HJ', ['Ḩajjah', Subdivisions.GOVERNORATE]],
+    ['HU', ['Al Ḩudaydah', Subdivisions.GOVERNORATE]],
+    ['IB', ['Ibb', Subdivisions.GOVERNORATE]],
+    ['JA', ['Al Jawf', Subdivisions.GOVERNORATE]],
+    ['LA', ['Laḩij', Subdivisions.GOVERNORATE]],
+    ['MA', ['Ma’rib', Subdivisions.GOVERNORATE]],
+    ['MR', ['Al Mahrah', Subdivisions.GOVERNORATE]],
+    ['MW', ['Al Maḩwīt', Subdivisions.GOVERNORATE]],
+    ['RA', ['Raymah', Subdivisions.GOVERNORATE]],
+    ['SA', ['Amānat al ‘Āşimah [city]', Subdivisions.MUNICIPALITY, { aliases: ['Amānat al ‘Āşimah'] }]],
+    ['SD', ['Şāʻdah', Subdivisions.GOVERNORATE]],
+    ['SH', ['Shabwah', Subdivisions.GOVERNORATE]],
+    ['SN', ['Şanʻā’', Subdivisions.GOVERNORATE]],
+    ['SU', ['Arkhabīl Suquţrá', Subdivisions.GOVERNORATE]],
+    ['TA', ['Tāʻizz', Subdivisions.GOVERNORATE]],
+  ]),
+}

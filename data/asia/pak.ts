@@ -15,9 +15,9 @@ export const PAK: Country = {
     ['BA', ['Balochistan', Subdivisions.PROVINCE]],
     ['GB', ['Gilgit-Baltistan', Subdivisions.PAKISTAN_ADMINISTERED_AREA]],
     ['IS', ['Islamabad', Subdivisions.FEDERAL_CAPITAL_TERRITORY, { en: 'Islamabad Capital Territory' }]],
-    ['JK', ['Azad Jammu and Kashmir', Subdivisions.PAKISTAN_ADMINISTERED_AREA]],
-    ['KP', ['Khyber Pakhtunkhwa', Subdivisions.PROVINCE]],
-    ['PB', ['Punjab', Subdivisions.PROVINCE]],
+    ['JK', ['Azad Jammu and Kashmir', Subdivisions.PAKISTAN_ADMINISTERED_AREA, { en: 'Azad Kashmir' }]],
+    ['KP', ['Khyber Pakhtunkhwa', Subdivisions.PROVINCE, { aliases: ['Khaībar Pakhtūnkhwā'] }]],
+    ['PB', ['Punjab', Subdivisions.PROVINCE, { aliases: ['Panjāb'] }]],
     ['SD', ['Sindh', Subdivisions.PROVINCE]],
   ]),
 }
