@@ -29,6 +29,10 @@ describe('.country()', () => {
       .toStrictEqual(expect.objectContaining({ alpha3: 'DEU', name: 'Germany' }))
   })
 
+  it('retains unambiguous v1 country names', () => {
+    expect(country('St. Maarten')).toBe(packs.americas.SXM)
+  })
+
   it('normalizes input before lookup', () => {
     expect(country('Vietnam'))
       .toStrictEqual(expect.objectContaining({ alpha3: 'VNM', name: 'Viet Nam' }))

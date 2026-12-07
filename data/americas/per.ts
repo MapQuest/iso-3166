@@ -12,7 +12,7 @@ export const PER: Country = {
   numeric: 604,
   undp: 'PER',
   subdivisions: new Map([
-    ['AMA', ['Amazonas', Subdivisions.REGION]],
+    ['AMA', ['Amazonas', Subdivisions.REGION, { qu: 'Amarumayu' }]],
     ['ANC', ['Ancash', Subdivisions.REGION]],
     ['APU', ['Apurímac', Subdivisions.REGION]],
     ['ARE', ['Arequipa', Subdivisions.REGION]],
@@ -23,7 +23,7 @@ export const PER: Country = {
     ['HUC', ['Huánuco', Subdivisions.REGION]],
     ['HUV', ['Huancavelica', Subdivisions.REGION]],
     ['ICA', ['Ica', Subdivisions.REGION]],
-    ['JUN', ['Junín', Subdivisions.REGION]],
+    ['JUN', ['Junín', Subdivisions.REGION, { qu: 'Hunin' }]],
     ['LAL', ['La Libertad', Subdivisions.REGION]],
     ['LAM', ['Lambayeque', Subdivisions.REGION]],
     ['LIM', ['Lima', Subdivisions.REGION]],
